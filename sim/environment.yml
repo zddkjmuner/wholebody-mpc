@@ -1,0 +1,19 @@
+name: wb-mpc
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pinocchio=3.3.0
+  - casadi=3.6.7
+  - numpy
+  - scipy
+  - meshcat-python
+  - matplotlib-base
+  - osqp
+  - pillow
+  - pip
+  - pip:
+      - mujoco==4.2.0
+      - trimesh==5.2.6
+      - pycollada==0.9.3

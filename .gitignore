@@ -1,0 +1,18 @@
+# Solver files
+*.mtx
+*.casadi
+
+# Codegen
+codegen/build
+codegen/retract
+codegen/sqp
+*.c
+
+# Other
+__pycache__
+.vscode
+plots
+
+# Local MuJoCo runs and converted meshes
+runs/
+.sim_cache/
